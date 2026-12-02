@@ -10,18 +10,18 @@ Coastal 10 m winds must exceed the upstream 850 hPa wind speed over the Kara Sea
 
 The original Malye Karmakuly (MK) downslope windstorm event series comes from Shestakova, A. A., Toropov, P. A., and Matveeva, T. A. (2020b). Climatology of extreme downslope windstorms in the Russian Arctic. *Weather and Climate Extremes*, 28, 100256.
 
-The station file uses the same temporal criteria as the reanalysis catalogues (minimum duration of 12 hours and merging of episodes separated by less than 72 hours). Wind and temperature parameters were calculated from Malye Karmakuly observations in the [AISORI station archive](http://aisori-m.meteo.ru/waisori/index0.xhtml). The release reproduces the event intervals and parameter values from `12h_72h_bora_Anna_with_params.csv`. During 1991–2016, 557 station events began. Use the southern-domain reanalysis catalogues for comparison.
+The station file uses the same temporal criteria as the reanalysis catalogues (minimum duration of 12 hours and merging of episodes separated by less than 72 hours). Wind and temperature parameters were calculated from Malye Karmakuly observations in the [AISORI station archive](http://aisori-m.meteo.ru/waisori/index0.xhtml). During 1991–2016, 557 station events began. Use the southern-domain reanalysis catalogues for comparison.
 
 Each station row gives the start and end times and the following observational fields. Empty cells indicate missing values.
 
-| Station column | Source field | Quantity |
-|---|---|---|
-| `peak_wind_time` | `max_wspd_day` | Timestamp of peak wind speed. |
-| `peak_wind_speed_m_s` | `max_wspd` | Peak station wind speed (m/s). |
-| `station_wind_speed_summary_m_s` | `med_wspd` | Event wind speed summary (m/s). |
-| `period_peak_wind_speed_m_s` | `max_wspd_period` | Peak wind speed for the period as reported in the source file (m/s). |
-| `station_temperature_difference_c` | `t2_diff` | Station air temperature difference (°C). |
-| `station_temperature_summary_c` | `med_t2_Bar` | Event air temperature summary at the station (°C). |
+| Station column | Quantity |
+|---|---|
+| `peak_wind_time` | Timestamp of peak wind speed. |
+| `peak_wind_speed_m_s` | Peak station wind speed (m/s). |
+| `station_wind_speed_summary_m_s` | Event wind speed summary (m/s). |
+| `period_peak_wind_speed_m_s` | Peak wind speed for the period as reported in the source file (m/s). |
+| `station_temperature_difference_c` | Station air temperature difference (°C). |
+| `station_temperature_summary_c` | Event air temperature summary at the station (°C). |
 
 ## Files
 
