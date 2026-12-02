@@ -6,6 +6,10 @@ The six reanalysis catalogues provide regional estimates. Each reanalysis row de
 
 Coastal 10 m winds must exceed the upstream 850 hPa wind speed over the Kara Sea. Wind directions must fall within 45° of 105° in the south or 157° in the north, and within 45° of 135° upstream. The spatial coverage threshold is 30% of the selected coastal domain. For the combined catalogue it applies across the combined coastal area. Conditions must persist for at least 12 consecutive hours. Qualifying periods separated by less than 72 hours are merged.
 
+## Malye Karmakuly station catalogue
+
+The observational catalogue gives start and end times for downslope windstorms at Malye Karmakuly (MK), from the station calendar compiled by Anna Shestakova and colleagues. The source file, `12h_72h_bora_Anna.csv`, already uses the same temporal criteria as the reanalyses (minimum episode duration of 12 hours and merging of episodes separated by less than 72 hours). The CSV preserves each supplied interval in the columns `event_start_time` and `event_end_time`. During the common validation period (1991–2016 inclusive), 557 station events began. For comparison with MK, use the southern-domain reanalysis catalogues.
+
 ## Files
 
 Dates below give the first event start and last event end. The ERA5 release includes events overlapping the manuscript study period beginning in January 1979. Its final year is partial.
@@ -18,6 +22,7 @@ Dates below give the first event start and last event end. The ERA5 release incl
 | [bora_events_era5_south.csv](data/bora_events_era5_south.csv) | 692 | 1979-01-26 | 2025-04-27 |
 | [bora_events_carra_combined.csv](data/bora_events_carra_combined.csv) | 629 | 1991-01-04 | 2024-12-31 |
 | [bora_events_era5_combined.csv](data/bora_events_era5_combined.csv) | 725 | 1979-01-06 | 2025-04-27 |
+| [downslope_windstorm_events_malye_karmakuly_12h_72h.csv](data/downslope_windstorm_events_malye_karmakuly_12h_72h.csv) | 1,022 | 1967-01-03 | 2017-06-28 |
 
 ## Variables
 
