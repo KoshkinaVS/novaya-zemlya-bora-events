@@ -8,7 +8,20 @@ Coastal 10 m winds must exceed the upstream 850 hPa wind speed over the Kara Sea
 
 ## Malye Karmakuly station catalogue
 
-The observational catalogue gives start and end times for downslope windstorms at Malye Karmakuly (MK), from the station calendar compiled by Anna Shestakova and colleagues. The source file, `12h_72h_bora_Anna.csv`, already uses the same temporal criteria as the reanalyses (minimum episode duration of 12 hours and merging of episodes separated by less than 72 hours). The CSV preserves each supplied interval in the columns `event_start_time` and `event_end_time`. During the common validation period (1991–2016 inclusive), 557 station events began. For comparison with MK, use the southern-domain reanalysis catalogues.
+The original Malye Karmakuly (MK) downslope windstorm event series comes from Shestakova, A. A., Toropov, P. A., and Matveeva, T. A. (2020b). Climatology of extreme downslope windstorms in the Russian Arctic. *Weather and Climate Extremes*, 28, 100256.
+
+The station file uses the same temporal criteria as the reanalysis catalogues (minimum duration of 12 hours and merging of episodes separated by less than 72 hours). Wind and temperature parameters were calculated from Malye Karmakuly observations in the [AISORI station archive](http://aisori-m.meteo.ru/waisori/index0.xhtml). The release reproduces the event intervals and parameter values from `12h_72h_bora_Anna_with_params.csv`. During 1991–2016, 557 station events began. Use the southern-domain reanalysis catalogues for comparison.
+
+Each station row gives the start and end times and the following observational fields. Empty cells indicate missing values.
+
+| Station column | Source field | Quantity |
+|---|---|---|
+| `peak_wind_time` | `max_wspd_day` | Timestamp of peak wind speed. |
+| `peak_wind_speed_m_s` | `max_wspd` | Peak station wind speed (m/s). |
+| `station_wind_speed_summary_m_s` | `med_wspd` | Event wind speed summary (m/s). |
+| `period_peak_wind_speed_m_s` | `max_wspd_period` | Peak wind speed for the period as reported in the source file (m/s). |
+| `station_temperature_difference_c` | `t2_diff` | Station air temperature difference (°C). |
+| `station_temperature_summary_c` | `med_t2_Bar` | Event air temperature summary at the station (°C). |
 
 ## Files
 
@@ -24,7 +37,7 @@ Dates below give the first event start and last event end. The ERA5 release incl
 | [bora_events_era5_combined.csv](data/bora_events_era5_combined.csv) | 725 | 1979-01-06 | 2025-04-27 |
 | [downslope_windstorm_events_malye_karmakuly_12h_72h.csv](data/downslope_windstorm_events_malye_karmakuly_12h_72h.csv) | 1,022 | 1967-01-03 | 2017-06-28 |
 
-## Variables
+## Reanalysis variables
 
 Files use UTF-8, comma separators and timestamps in `YYYY-MM-DD HH:MM:SS` format. Blank cells indicate unavailable values. Surface heat flux fields occur only in ERA5 files. Flux values retain the sign used in the event catalogues.
 
